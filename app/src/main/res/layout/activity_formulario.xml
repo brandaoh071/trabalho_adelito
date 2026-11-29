@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/formulario"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/branco"
+        android:orientation="vertical">
+
+    <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            app:navigationContentDescription="@string/voltar"
+            app:navigationIcon="@drawable/ic_voltar"
+            app:titleTextAppearance="@style/TextAppearance.Material3.TitleLarge"/>
+
+    <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/borda"/>
+
+    <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+        <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+            <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_cartao_local"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingHorizontal="14dp"
+                    android:paddingVertical="12dp">
+
+                <ImageView
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:background="@drawable/bg_play"
+                        android:importantForAccessibility="no"
+                        android:padding="10dp"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/ic_local"
+                        app:tint="@color/branco"/>
+
+                <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                    <TextView
+                            android:id="@+id/txtLocal"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:textColor="@color/azul_escuro"
+                            android:textSize="15sp"
+                            android:textStyle="bold"/>
+
+                    <TextView
+                            android:id="@+id/txtLocalDetalhe"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:textColor="@color/texto_secundario"
+                            android:textSize="12sp"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:orientation="horizontal">
+
+                <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/fotos_e_videos"
+                        android:textColor="@color/texto"
+                        android:textSize="14sp"
+                        android:textStyle="bold"/>
+
+                <TextView
+                        android:id="@+id/txtQuantidade"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/texto_secundario"
+                        android:textSize="13sp"/>
+            </LinearLayout>
+
+            <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:orientation="horizontal">
+
+                <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnAdicionarFoto"
+                        style="@style/Widget.Material3.Button.OutlinedButton"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="6dp"
+                        android:layout_weight="1"
+                        android:minHeight="52dp"
+                        android:text="@string/adicionar_foto"
+                        app:cornerRadius="12dp"
+                        app:icon="@drawable/ic_camera"
+                        app:iconGravity="textStart"
+                        app:strokeColor="@color/azul"/>
+
+                <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnAdicionarVideo"
+                        style="@style/Widget.Material3.Button.OutlinedButton"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="6dp"
+                        android:layout_weight="1"
+                        android:minHeight="52dp"
+                        android:text="@string/adicionar_video"
+                        app:cornerRadius="12dp"
+                        app:icon="@drawable/ic_video"
+                        app:iconGravity="textStart"
+                        app:strokeColor="@color/azul"/>
+            </LinearLayout>
+
+            <HorizontalScrollView
+                    android:id="@+id/rolagemGaleria"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:scrollbars="none">
+
+                <LinearLayout
+                        android:id="@+id/galeria"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"/>
+            </HorizontalScrollView>
+
+            <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:text="@string/como_esta_o_tempo"
+                    android:textColor="@color/texto"
+                    android:textSize="14sp"
+                    android:textStyle="bold"/>
+
+            <com.google.android.material.button.MaterialButtonToggleGroup
+                    android:id="@+id/grupoCondicao"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    app:selectionRequired="true"
+                    app:singleSelection="true">
+
+                <com.google.android.material.button.MaterialButton
+                        style="@style/Botao.Segmentado"
+                        android:layout_height="80dp"
+                        android:text="@string/sol"
+                        app:icon="@drawable/ic_sol"
+                        app:iconGravity="top"
+                        app:iconTint="@null"/>
+
+                <com.google.android.material.button.MaterialButton
+                        style="@style/Botao.Segmentado"
+                        android:layout_height="80dp"
+                        android:text="@string/nublado"
+                        app:icon="@drawable/ic_nublado"
+                        app:iconGravity="top"
+                        app:iconTint="@null"/>
+
+                <com.google.android.material.button.MaterialButton
+                        style="@style/Botao.Segmentado"
+                        android:layout_height="80dp"
+                        android:text="@string/chuva"
+                        app:icon="@drawable/ic_chuva"
+                        app:iconGravity="top"
+                        app:iconTint="@null"/>
+            </com.google.android.material.button.MaterialButtonToggleGroup>
+
+            <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:orientation="vertical">
+
+                <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/campoTemperatura"
+                        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                        android:layout_width="160dp"
+                        android:layout_height="wrap_content"
+                        android:hint="@string/temperatura"
+                        app:suffixText="@string/celsius">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/edtTemperatura"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:inputType="numberSigned"
+                            android:maxLength="3"/>
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:hint="@string/observacao">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/edtObservacao"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:inputType="textCapSentences"
+                            android:maxLines="1"/>
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/borda"/>
+
+    <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSalvar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="20dp"
+            android:layout_marginVertical="12dp"
+            android:minHeight="56dp"
+            android:text="@string/salvar_registro"
+            android:textSize="16sp"
+            app:cornerRadius="14dp"/>
+</LinearLayout>

@@ -1,0 +1,32 @@
+<resources>
+    <style name="Theme.Aplicativo_adelito" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/azul</item>
+        <item name="colorOnPrimary">@color/branco</item>
+        <item name="colorPrimaryContainer">@color/azul_claro</item>
+        <item name="colorOnPrimaryContainer">@color/azul_escuro</item>
+        <item name="colorSecondaryContainer">@color/azul_claro</item>
+        <item name="colorOnSecondaryContainer">@color/azul_escuro</item>
+        <item name="colorSurface">@color/branco</item>
+        <item name="colorSurfaceContainerLowest">@color/branco</item>
+        <item name="colorSurfaceContainerLow">@color/branco</item>
+        <item name="colorSurfaceContainer">@color/fundo</item>
+        <item name="colorSurfaceContainerHigh">@color/branco</item>
+        <item name="colorSurfaceContainerHighest">@color/fundo</item>
+        <item name="colorOnSurface">@color/texto</item>
+        <item name="colorOnSurfaceVariant">@color/texto_secundario</item>
+        <item name="colorOutline">@color/borda_forte</item>
+        <item name="colorError">@color/erro</item>
+        <item name="android:colorBackground">@color/fundo</item>
+    </style>
+
+    <style name="Botao.Segmentado" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:paddingStart">4dp</item>
+        <item name="android:paddingEnd">4dp</item>
+        <item name="android:maxLines">1</item>
+        <item name="autoSizeTextType">uniform</item>
+        <item name="autoSizeMinTextSize">9sp</item>
+        <item name="autoSizeMaxTextSize">14sp</item>
+    </style>
+</resources>

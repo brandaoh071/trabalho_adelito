@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/fundo"
+        android:orientation="vertical"
+        tools:context=".MainActivity">
+
+    <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+        <LinearLayout
+                android:id="@+id/telaRegistros"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+
+            <LinearLayout
+                    android:id="@+id/cabecalho"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@color/azul"
+                    android:orientation="vertical"
+                    android:paddingHorizontal="20dp"
+                    android:paddingTop="24dp"
+                    android:paddingBottom="20dp">
+
+                <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/app_name"
+                        android:textColor="@color/branco"
+                        android:textSize="26sp"
+                        android:textStyle="bold"/>
+
+                <TextView
+                        android:id="@+id/txtContador"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/azul_suave"
+                        android:textSize="14sp"/>
+            </LinearLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/campoBusca"
+                    style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="20dp"
+                    android:layout_marginTop="16dp"
+                    android:hint="@string/buscar"
+                    app:boxBackgroundColor="@color/branco"
+                    app:boxCornerRadiusBottomEnd="14dp"
+                    app:boxCornerRadiusBottomStart="14dp"
+                    app:boxCornerRadiusTopEnd="14dp"
+                    app:boxCornerRadiusTopStart="14dp"
+                    app:boxStrokeColor="@color/azul"
+                    app:endIconMode="clear_text"
+                    app:startIconDrawable="@drawable/ic_busca">
+
+                <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/edtBusca"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:imeOptions="actionSearch"
+                        android:inputType="text"
+                        android:maxLines="1"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <HorizontalScrollView
+                    android:id="@+id/rolagemFiltro"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:clipToPadding="false"
+                    android:paddingHorizontal="20dp"
+                    android:scrollbars="none">
+
+            <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/grupoFiltro"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    app:checkedChip="@id/chipTodos"
+                    app:selectionRequired="true"
+                    app:singleLine="true"
+                    app:singleSelection="true">
+
+                <com.google.android.material.chip.Chip
+                        android:id="@+id/chipTodos"
+                        style="@style/Widget.Material3.Chip.Filter"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/todos"/>
+
+                <com.google.android.material.chip.Chip
+                        android:id="@+id/chipSol"
+                        style="@style/Widget.Material3.Chip.Filter"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/sol"/>
+
+                <com.google.android.material.chip.Chip
+                        android:id="@+id/chipNublado"
+                        style="@style/Widget.Material3.Chip.Filter"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/nublado"/>
+
+                <com.google.android.material.chip.Chip
+                        android:id="@+id/chipChuva"
+                        style="@style/Widget.Material3.Chip.Filter"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/chuva"/>
+            </com.google.android.material.chip.ChipGroup>
+            </HorizontalScrollView>
+
+            <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1">
+
+                <ListView
+                        android:id="@+id/listaRegistros"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:clipToPadding="false"
+                        android:divider="@android:color/transparent"
+                        android:dividerHeight="10dp"
+                        android:listSelector="@android:color/transparent"
+                        android:paddingHorizontal="20dp"
+                        android:paddingTop="12dp"
+                        android:paddingBottom="96dp"/>
+
+                <ScrollView
+                        android:id="@+id/vazio"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:fillViewport="true">
+
+                <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:paddingHorizontal="32dp"
+                        android:paddingTop="24dp"
+                        android:paddingBottom="104dp">
+
+                    <ImageView
+                            android:layout_width="96dp"
+                            android:layout_height="96dp"
+                            android:background="@drawable/bg_circulo"
+                            android:importantForAccessibility="no"
+                            android:scaleType="center"
+                            android:src="@drawable/ic_vazio"/>
+
+                    <TextView
+                            android:id="@+id/txtVazioTitulo"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="20dp"
+                            android:gravity="center"
+                            android:textColor="@color/texto"
+                            android:textSize="20sp"
+                            android:textStyle="bold"/>
+
+                    <TextView
+                            android:id="@+id/txtVazioMensagem"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:gravity="center"
+                            android:lineSpacingMultiplier="1.3"
+                            android:textColor="@color/texto_secundario"
+                            android:textSize="15sp"/>
+                </LinearLayout>
+                </ScrollView>
+
+                <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
+                        android:id="@+id/fabNovo"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="bottom|end"
+                        android:layout_margin="20dp"
+                        android:text="@string/novo_registro"
+                        android:textColor="@color/branco"
+                        app:backgroundTint="@color/azul"
+                        app:icon="@drawable/ic_mais"
+                        app:iconTint="@color/branco"/>
+            </FrameLayout>
+        </LinearLayout>
+
+        <LinearLayout
+                android:id="@+id/telaMapa"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+            <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="3">
+
+                <org.osmdroid.views.MapView
+                        android:id="@+id/mapa"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"/>
+
+                <LinearLayout
+                        android:id="@+id/controlesMapa"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:paddingHorizontal="16dp"
+                        android:paddingTop="16dp">
+
+                    <com.google.android.material.button.MaterialButtonToggleGroup
+                            android:id="@+id/grupoPeriodo"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_pilula"
+                            android:elevation="4dp"
+                            android:padding="4dp"
+                            app:checkedButton="@id/btnTudo"
+                            app:selectionRequired="true"
+                            app:singleSelection="true">
+
+                        <com.google.android.material.button.MaterialButton
+                                android:id="@+id/btnHoje"
+                                style="@style/Botao.Segmentado"
+                                android:layout_height="48dp"
+                                android:text="@string/hoje"/>
+
+                        <com.google.android.material.button.MaterialButton
+                                android:id="@+id/btnSeteDias"
+                                style="@style/Botao.Segmentado"
+                                android:layout_height="48dp"
+                                android:text="@string/sete_dias"/>
+
+                        <com.google.android.material.button.MaterialButton
+                                android:id="@+id/btnTudo"
+                                style="@style/Botao.Segmentado"
+                                android:layout_height="48dp"
+                                android:text="@string/tudo"/>
+                    </com.google.android.material.button.MaterialButtonToggleGroup>
+
+                    <ImageButton
+                            android:id="@+id/btnEnquadrar"
+                            android:layout_width="52dp"
+                            android:layout_height="52dp"
+                            android:layout_marginStart="8dp"
+                            android:background="@drawable/bg_botao_redondo"
+                            android:contentDescription="@string/enquadrar"
+                            android:elevation="4dp"
+                            android:src="@drawable/ic_enquadrar"/>
+                </LinearLayout>
+            </FrameLayout>
+
+            <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="2"
+                    android:layout_marginTop="-20dp"
+                    android:background="@drawable/bg_painel"
+                    android:elevation="8dp"
+                    android:orientation="vertical"
+                    android:paddingHorizontal="20dp"
+                    android:paddingTop="10dp">
+
+                <View
+                        android:layout_width="40dp"
+                        android:layout_height="4dp"
+                        android:layout_gravity="center_horizontal"
+                        android:background="@drawable/bg_alca"/>
+
+                <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginBottom="10dp"
+                        android:orientation="vertical">
+
+                    <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/seu_trajeto"
+                            android:textColor="@color/texto"
+                            android:textSize="18sp"
+                            android:textStyle="bold"/>
+
+                    <TextView
+                            android:id="@+id/txtResumoTrajeto"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textColor="@color/texto_secundario"
+                            android:textSize="13sp"/>
+                </LinearLayout>
+
+                <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+
+                    <ListView
+                            android:id="@+id/listaParadas"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:divider="@null"
+                            android:listSelector="@android:color/transparent"/>
+
+                    <TextView
+                            android:id="@+id/txtSemTrajeto"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:gravity="center"
+                            android:padding="16dp"
+                            android:text="@string/sem_trajeto"
+                            android:textColor="@color/texto_secundario"
+                            android:textSize="15sp"/>
+                </FrameLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+            android:id="@+id/navegacao"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/branco"
+            app:menu="@menu/navegacao"/>
+</LinearLayout>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="76dp"
+        android:layout_height="96dp"
+        android:layout_marginEnd="10dp">
+
+    <ImageView
+            android:id="@+id/imgMidia"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_miniatura"
+            android:backgroundTint="@color/azul_claro"
+            android:contentDescription="@string/miniatura"
+            android:scaleType="centerCrop"/>
+
+    <ImageView
+            android:id="@+id/imgPlay"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_gravity="center"
+            android:background="@drawable/bg_play"
+            android:importantForAccessibility="no"
+            android:padding="9dp"
+            android:src="@drawable/ic_play"/>
+
+    <ImageButton
+            android:id="@+id/btnRemover"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_gravity="top|end"
+            android:background="@android:color/transparent"
+            android:contentDescription="@string/remover"
+            android:padding="6dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/bg_remover"/>
+</FrameLayout>

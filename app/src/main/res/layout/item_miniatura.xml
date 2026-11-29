@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:layout_marginEnd="8dp"
+        android:focusable="true"
+        android:foreground="@drawable/fg_selecao">
+
+    <ImageView
+            android:id="@+id/imgMiniatura"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_miniatura"
+            android:backgroundTint="@color/azul_claro"
+            android:contentDescription="@string/miniatura"
+            android:scaleType="centerCrop"/>
+
+    <ImageView
+            android:id="@+id/imgPlay"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_gravity="center"
+            android:background="@drawable/bg_play"
+            android:importantForAccessibility="no"
+            android:padding="7dp"
+            android:src="@drawable/ic_play"/>
+</FrameLayout>

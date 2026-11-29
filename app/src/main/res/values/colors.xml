@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="azul">#1565C0</color>
+    <color name="azul_escuro">#0D47A1</color>
+    <color name="azul_claro">#E3F0FC</color>
+    <color name="azul_suave">#DCE9FA</color>
+    <color name="fundo">#F5F8FC</color>
+    <color name="branco">#FFFFFF</color>
+    <color name="texto">#0F1F33</color>
+    <color name="texto_secundario">#4A5B70</color>
+    <color name="texto_terciario">#5D6D80</color>
+    <color name="borda">#DBE4EF</color>
+    <color name="borda_forte">#C3D3E6</color>
+    <color name="sol">#D98A00</color>
+    <color name="sol_fundo">#FFF4DC</color>
+    <color name="nublado">#5D6D80</color>
+    <color name="nublado_fundo">#EEF1F5</color>
+    <color name="erro">#B3261E</color>
+    <color name="erro_fundo">#FDF3F3</color>
+    <color name="erro_borda">#F3D0D0</color>
+    <color name="escuro_translucido">#B30F1F33</color>
+</resources>

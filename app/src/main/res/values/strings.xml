@@ -1,0 +1,79 @@
+<resources>
+    <string name="app_name">Diário do Tempo</string>
+    <string name="contador">Meus registros (%d)</string>
+    <string name="buscar">Buscar na observação ou local</string>
+    <string name="todos">Todos</string>
+    <string name="sol">Sol</string>
+    <string name="nublado">Nublado</string>
+    <string name="chuva">Chuva</string>
+    <string name="miniatura">Miniatura da mídia</string>
+    <string name="midia_principal">Foto ou vídeo do registro</string>
+    <string name="temperatura_formato">%d°</string>
+    <string name="detalhes_formato">%1$s · %2$s</string>
+    <string name="parada_resumo">%1$s · %2$s · %3$s</string>
+    <string name="sem_observacao">(sem observação)</string>
+    <string name="vazio_titulo">Nenhum registro ainda</string>
+    <string name="vazio_mensagem">Toque em \"Novo registro\" para registrar o tempo de hoje.</string>
+    <string name="sem_resultados_titulo">Nada encontrado</string>
+    <string name="sem_resultados_mensagem">Tente outro filtro ou outra busca.</string>
+    <string name="novo_registro">Novo registro</string>
+    <string name="editar_registro">Editar registro</string>
+    <string name="fotos_e_videos">Fotos e vídeos</string>
+    <string name="adicionar_foto">Foto</string>
+    <string name="adicionar_video">Vídeo</string>
+    <string name="remover">Remover</string>
+    <string name="voltar">Voltar</string>
+    <string name="como_esta_o_tempo">Como está o tempo?</string>
+    <string name="temperatura">Temperatura</string>
+    <string name="celsius">°C</string>
+    <string name="observacao">Observação</string>
+    <string name="informe_temperatura">Informe a temperatura</string>
+    <string name="adicione_midia">Adicione pelo menos uma foto ou vídeo</string>
+    <string name="salvar_registro">Salvar registro</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="editar">Editar</string>
+    <string name="excluir">Excluir</string>
+    <string name="excluir_titulo">Excluir registro?</string>
+    <string name="excluir_mensagem">O registro e todas as fotos e vídeos dele serão apagados.</string>
+    <string name="registro_salvo">Registro salvo</string>
+    <string name="captura_cancelada">Captura cancelada</string>
+    <string name="sem_camera">Nenhum app de câmera encontrado</string>
+    <string name="arquivo_nao_encontrado">Arquivo não encontrado</string>
+    <string name="sem_visualizador">Nenhum app para abrir este arquivo</string>
+    <string name="local_obtendo">Obtendo localização…</string>
+    <string name="local_aguarde">Isso pode levar alguns segundos</string>
+    <string name="local_indisponivel">Localização indisponível</string>
+    <string name="local_dica">Permita e ative a localização para registrar onde você está</string>
+    <string name="local_precisao">Precisão de %1$d m · %2$s</string>
+    <string name="local_sem_nome">Local registrado</string>
+    <string name="ver_no_mapa">Ver no mapa</string>
+    <string name="contador_midia">%1$d / %2$d</string>
+    <string name="registros">Registros</string>
+    <string name="mapa">Mapa</string>
+    <string name="hoje">Hoje</string>
+    <string name="sete_dias">7 dias</string>
+    <string name="tudo">Tudo</string>
+    <string name="enquadrar">Mostrar todos os registros no mapa</string>
+    <string name="seu_trajeto">Seu trajeto</string>
+    <string name="trajeto_resumo">%1$s · %2$s km</string>
+    <string name="nenhum_item">Nenhum item</string>
+    <string name="nenhum_registro">Nenhum registro</string>
+    <string name="sem_trajeto">Nenhum registro com localização neste período.</string>
+
+    <plurals name="fotos">
+        <item quantity="one">%d foto</item>
+        <item quantity="other">%d fotos</item>
+    </plurals>
+    <plurals name="videos">
+        <item quantity="one">%d vídeo</item>
+        <item quantity="other">%d vídeos</item>
+    </plurals>
+    <plurals name="itens">
+        <item quantity="one">%d item</item>
+        <item quantity="other">%d itens</item>
+    </plurals>
+    <plurals name="registros">
+        <item quantity="one">%d registro</item>
+        <item quantity="other">%d registros</item>
+    </plurals>
+</resources>
