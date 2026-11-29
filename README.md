@@ -103,6 +103,3 @@ Guarde a keystore em lugar seguro e **nunca** a envie para o repositório. Sem e
 ## Créditos
 
 Mapas © [colaboradores do OpenStreetMap](https://www.openstreetmap.org/copyright), servidos por [openstreetmap.de](https://openstreetmap.de), exibidos com [osmdroid](https://github.com/osmdroid/osmdroid).
-# trabalho_adelito
-# trabalho_adelito
-# trabalho_adelito
